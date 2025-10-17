@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-api-1760724727
+  annotations:
+    github.com/project-slug: sf34gsd/demo-api-1760724727
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
